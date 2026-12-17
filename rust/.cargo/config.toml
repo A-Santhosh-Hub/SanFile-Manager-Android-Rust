@@ -1,0 +1,3 @@
+# Android NDK linkers are resolved dynamically by Gradle (`buildRustCore` task in app/build.gradle.kts)
+# or via rust/build_android.ps1 / rust/build_android.sh using your local Android SDK & NDK path.
+# No machine-specific paths are hardcoded here.
